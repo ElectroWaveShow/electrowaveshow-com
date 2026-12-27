@@ -766,5 +766,25 @@
   });
 })();
 </script>
+
+<script data-goatcounter="https://electrowaveshow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href]');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  var href = a.href;
+  var name = null;
+  if (/radiowigwam/i.test(href)) name = 'click-listen-live';
+  else if (/mixcloud/i.test(href)) name = 'click-mixcloud-catchup';
+  else if (/shopify|myshopify/i.test(href)) name = 'click-shop';
+  else if (/muse\.ai/i.test(href)) name = 'click-app';
+  else if (/facebook/i.test(href)) name = 'click-facebook';
+  else if (/threads/i.test(href)) name = 'click-threads';
+  else if (/instagram/i.test(href)) name = 'click-instagram';
+  else if (/tiktok/i.test(href)) name = 'click-tiktok';
+  else if (/^mailto:/i.test(href)) name = 'click-email';
+  if (name) window.goatcounter.count({ path: name, title: name, event: true });
+});
+</script>
 </body>
 </html>
