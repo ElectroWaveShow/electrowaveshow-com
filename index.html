@@ -473,6 +473,10 @@
           <span class="t">TikTok <span aria-hidden="true">↗</span></span>
           <span class="s">@electrowaveshow</span>
         </a>
+        <a class="social" href="https://www.youtube.com/@electrowaveshow" target="_blank" rel="noreferrer">
+          <span class="t">YouTube <span aria-hidden="true">↗</span></span>
+          <span class="s">@electrowaveshow — Shorts &amp; videos</span>
+        </a>
       </div>
     </div>
   </section>
@@ -782,6 +786,7 @@ document.addEventListener('click', function (e) {
   else if (/threads/i.test(href)) name = 'click-threads';
   else if (/instagram/i.test(href)) name = 'click-instagram';
   else if (/tiktok/i.test(href)) name = 'click-tiktok';
+  else if (/youtube/i.test(href)) name = 'click-youtube';
   else if (/^mailto:/i.test(href)) name = 'click-email';
   if (name) window.goatcounter.count({ path: name, title: name, event: true });
 });
